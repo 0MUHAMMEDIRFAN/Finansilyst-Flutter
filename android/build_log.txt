@@ -1,0 +1,31 @@
+Starting a Gradle Daemon, 1 incompatible Daemon could not be reused, use --status for details
+
+> Configure project :gradle
+WARNING: Unsupported Kotlin plugin version.
+The `embedded-kotlin` and `kotlin-dsl` plugins rely on features of Kotlin `1.8.20` that might work differently than in the requested version `1.9.20`.
+
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources
+
+> Task :gradle:compileKotlin FAILED
+e: file:///C:/Users/irfan/flutter/packages/flutter_tools/gradle/src/main/kotlin/FlutterPlugin.kt:749:21 Unresolved reference: filePermissions
+e: file:///C:/Users/irfan/flutter/packages/flutter_tools/gradle/src/main/kotlin/FlutterPlugin.kt:750:25 Unresolved reference: user
+e: file:///C:/Users/irfan/flutter/packages/flutter_tools/gradle/src/main/kotlin/FlutterPlugin.kt:751:29 Unresolved reference: read
+e: file:///C:/Users/irfan/flutter/packages/flutter_tools/gradle/src/main/kotlin/FlutterPlugin.kt:752:29 Unresolved reference: write
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':gradle:compileKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 29s
+4 actionable tasks: 3 executed, 1 up-to-date
